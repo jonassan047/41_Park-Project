@@ -3,6 +3,10 @@
 PARK プロジェクト（41_Park-Project）で何をやったかの記録（作業履歴）。新しいものを上に足す。
 今の状態は各フォルダの `CURRENT.md`、次にやること・返事待ちは [92_FromJoe](../92_FromJoe/CURRENT.md)、全体の概要は [概要](../00_Policies/概要.md)。
 
+## 2026-11-30（Leo）WIZ の PARK の画面に WEB ボタン3つ
+
+TEZZO の指示で、WIZ（20_Desktop）の web タブ4つを、別ウィンドウのブラウザを開くボタンにした：WEB(管理)＝Chrome、WEB(SES)＝Firefox、WEB(EG)＝Edge。担当者用は無くした。試験用の窓で3つとも PARK が開くことを確認。**TEZZO の WIZ では未確認**（⟳）。戻し方：20_Desktop の該当コミットを `git revert`。
+
 ## 2026-11-29（Leo）v0.24.2 仮登録の期限の二重表示を削除
 
 TEZZO：「仮登録中（期限切れ）があれば意味が分かる。こういう無駄な表示はすべて削除」。

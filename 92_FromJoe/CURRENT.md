@@ -1,10 +1,15 @@
-# 2026-11-29 ジョーから次の作業へ（Park-Project）
+# 2026-11-30 ジョーから次の作業へ（Park-Project）
 
 > 次に作業を始めるとき、まずこのファイルを読む。全体の引き継ぎは Desktop の `92_FromJoe/CURRENT.md` にある（Desktop は全体の IF）。
 
 ## 区分
 
 Ministry of Business（40 帯）。2026-10-14 に `40_Business-Planning` の会話から独立した新しいプロジェクト。
+
+## WIZ の WEB ボタン　2026-11-30
+
+- 決めたこと（TEZZO）：PARK の画面のタブは「会話」「md」「WEB(管理)」「WEB(SES)」「WEB(EG)」。WEB は Chrome・Firefox・Edge の別ウィンドウで PARK を開く。20_Desktop を Leo が直した。
+- 未確認：⟳ 後の TEZZO の WIZ。担当者用（web(Chr)）は無くした。
 
 ## v0.24.2 仮登録の期限の二重表示を削除　2026-11-29
 
