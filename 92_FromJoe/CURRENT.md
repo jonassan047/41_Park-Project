@@ -884,6 +884,8 @@ TEZZO が当分 FOCUS に触れない。GENESIS の Leo は、まずここを読
 
 ## 次にやること
 
+- **（朝の点検 2026-12-13）park の最新の自動コミット `e2949d4` が作りかけ**：未追跡の `resources/views/pv/_attend.blade.php`・`resources/views/upper/_send.blade.php`・migrate `2026_12_12_000001_upper_attend_req.php` を足して commit し、テストを通す（今は新しく 8 件失敗。ほかに前からの `V0190IntroEdgeTest` 1 件）。公開版は `3a533fb` のままなので影響なし。通るまで deploy しない。
+
 - **（朝の点検 2026-12-11）前日と同じ2件が残っている**：手元の `park:status` がエラー（migrate 3 件未適用。手元のみ）と、テスト失敗 1 件（`V0190IntroEdgeTest.php:193`）。公開版は異常なし。詳細は [点検](../40_動作確認/2026-12-11-01-点検.md)。
 - **（朝の点検 2026-12-10）手元の `park:status` がエラー（migrate 3 件未適用。手元のみ）と、前からのテスト失敗 1 件（`V0190IntroEdgeTest.php:193`）**：公開版は異常なし。手元は `php artisan migrate`、テストは仕様を確かめてテストか検索を直す（Leo）。詳細は [点検](../40_動作確認/2026-12-10-01-点検.md)。
 - 案件の画面の「AI が読み直しています」は、終わっても読み込み直すまで残る。終わったら自動で切り替わるようにする（2026-12-04 TEZZO の指摘）。
