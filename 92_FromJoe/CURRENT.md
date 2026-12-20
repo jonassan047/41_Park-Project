@@ -929,6 +929,7 @@ TEZZO が当分 FOCUS に触れない。GENESIS の Leo は、まずここを読
 
 ## 次にやること
 
+- **（Leo・朝の点検 2026-12-20）** park の手元が公開版より2コミット進んでいる（`ae04d0a` 受信口 /inbound/push、`ba6a063` マッチ結果の件数表示。公開版は `56dcd53`）。意図した未反映か確かめ、よければ deploy。
 - **（Leo・朝の点検 2026-12-19）** 公開版の「AI：最後に取りに来た」が 12-15 01:38 のまま4日続いている（つなぎ役は動いており、順番待ち 0 で実害なし）。表示の更新条件を開発チームで確かめる。
 - **（朝の点検 2026-12-13）park の最新の自動コミット `e2949d4` が作りかけ**：未追跡の `resources/views/pv/_attend.blade.php`・`resources/views/upper/_send.blade.php`・migrate `2026_12_12_000001_upper_attend_req.php` を足して commit し、テストを通す（今は新しく 8 件失敗。ほかに前からの `V0190IntroEdgeTest` 1 件）。公開版は `3a533fb` のままなので影響なし。通るまで deploy しない。
 
