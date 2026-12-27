@@ -1,6 +1,6 @@
 const P = require('pptxgenjs');
 const meta = require('./meta.json');
-const OUT = 'D:/Workspace/41_Park-Project/98_Outputs/SES用クイックスタート/2026-11-26-02-PARKクイックスタート-SES.pptx';
+const OUT = 'D:/Workspace/41_Park-Project/80_Outputs/SES用クイックスタート/2026-11-26-02-PARKクイックスタート-SES.pptx';
 const p = new P();
 p.defineLayout({ name: 'W', width: 13.333, height: 7.5 }); p.layout = 'W';
 p.theme = { headFontFace: 'Yu Gothic', bodyFontFace: 'Yu Gothic' };

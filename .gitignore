@@ -4,4 +4,4 @@
 *.inspect.ndjson
 
 # 案件メールの全文が入ったレポート（このリポジトリは公開なので上げない。2026-11-13 Leo）
-98_Outputs/*.xlsx
+80_Outputs/*.xlsx

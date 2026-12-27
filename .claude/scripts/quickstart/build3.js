@@ -4,7 +4,7 @@ const P = require('pptxgenjs');
 const { chromium } = require('playwright-core');
 const fs = require('fs'), path = require('path');
 const meta = require('./meta.json');
-const OUT = 'D:/Workspace/41_Park-Project/98_Outputs/SES用クイックスタート/2026-11-26-03-PARKクイックスタート-SES.pptx';
+const OUT = 'D:/Workspace/41_Park-Project/80_Outputs/SES用クイックスタート/2026-11-26-03-PARKクイックスタート-SES.pptx';
 const DK = '214E37', LIGHT = 'E1F0E8', MID = '3D9465', RED = 'D62828', INK = '222222', F = 'Yu Gothic';
 const R = (x, y, width, height) => ({ x, y, width, height });
 const M = (k, i) => meta[k].boxes[i];
